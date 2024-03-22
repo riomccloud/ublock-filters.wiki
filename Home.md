@@ -1,0 +1,1 @@
+* [Supported websites](https://github.com/riomccloud/ublock-filters/wiki/Supported-websites)
