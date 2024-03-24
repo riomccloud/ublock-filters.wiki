@@ -9,6 +9,9 @@ Made for artists and anyone that just use the service for posting content, and d
 
 ![Bluesky interface example with filters enabled](https://raw.githubusercontent.com/riomccloud/ublock-filters/testing/screenshots/bluesky.jpg)
 
+## Discord
+Removes buttons and ads for Discord's Store, Nitro and other garbage.
+
 ## Facebook
 Removes the large banners in header and footer that beg for the user to login or create an account, covering large parts of the screen.
 
