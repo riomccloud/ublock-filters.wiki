@@ -39,6 +39,9 @@ Made for artists and anyone that just use the service for posting content, and d
 
 ![Mastodon interface example with filters enabled](https://raw.githubusercontent.com/riomccloud/ublock-filters/testing/screenshots/mastodon.jpg)
 
+## WhatsApp Web
+Removes the "Download WhatsApp for Windows/macOS" button at the bottom left corner.
+
 ## X/Twitter
 Made for artists and anyone that just use the service for posting content, and don't want to waste time into timelines and social network nonsense. Removes access to the main page and superfluous buttons, leaving alone only notifications, private messages, profile and settings. Posts can be done with the button at the left.
 
